@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoAgro: Produzir sem Destruir</title>
+
+    <!-- Conexão com o CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 EcoAgro: Produzir sem Destruir</h1>
+    <p>Conheça práticas que fortalecem o agro e garantem um futuro sustentável.</p>
+    <a href="#simulador" class="btn">Começar Jornada</a>
+</header>
+
+<nav>
+    <a href="#solo">Solo</a>
+    <a href="#agua">Água</a>
+    <a href="#bio">Biodiversidade</a>
+    <a href="#simulador">Simulador</a>
+</nav>
+
+<section id="solo">
+    <h2>🌾 Conservação do Solo</h2>
+    <p>O solo é a base da produção agrícola sustentável.</p>
+</section>
+
+<section id="agua">
+    <h2>💧 Proteção das Nascentes</h2>
+    <p>Preservar a água é garantir o futuro da agricultura.</p>
+</section>
+
+<section id="bio">
+    <h2>🦋 Biodiversidade</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🐝 Abelhas</h3>
+            <p>Polinizam diversas culturas agrícolas.</p>
+        </div>
+
+        <div class="card">
+            <h3>🪱 Minhocas</h3>
+            <p>Melhoram a fertilidade do solo.</p>
+        </div>
+
+        <div class="card">
+            <h3>🐦 Pássaros</h3>
+            <p>Auxiliam no controle de pragas.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="simulador">
+    <h2>🎮 Monte Sua Fazenda Sustentável</h2>
+
+    <label>Solo</label>
+    <select id="soloP">
+        <option value="20">Plantio Direto (+20)</option>
+        <option value="-20">Queimada (-20)</option>
+    </select>
+
+    <label>Água</label>
+    <select id="aguaP">
+        <option value="20">Proteção das Nascentes (+20)</option>
+        <option value="-15">Uso Excessivo (-15)</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="calcular()">Ver Resultado</button>
+
+    <div id="resultado"></div>
+</section>
+
+<footer>
+    <p>🌱 Projeto Agrinho 2026 - EcoAgro</p>
+</footer>
+
+<!-- Conexão com o JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
